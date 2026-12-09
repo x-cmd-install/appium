@@ -14,11 +14,11 @@ x install appium
 
 ## Code insight
 
-Total: **96,553** lines of code across **717** files in the top 5 languages.
+Total: **97,408** lines of code across **719** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 70,962 | 11,334 | 8,558 | 562 |
+| TypeScript | 71,817 | 11,349 | 8,635 | 564 |
 | Json | 22,468 | 0 | 0 | 93 |
 | JavaScript | 2,000 | 611 | 325 | 36 |
 | Yaml | 559 | 3 | 7 | 10 |
@@ -42,35 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `appium@4.0.2` (2026-11-27)
-- **Last commit**: 2026-12-07
+- **Latest**: `@appium/types@3.1.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 
 ## Popularity
 
-- **Stars**: 22,306 · **Forks**: 6,298 · **Open issues**: 14,040 · **Contributors**: 377
+- **Stars**: 22,309 · **Forks**: 6,301 · **Open issues**: 14,040 · **Contributors**: 379
 
 ## Totals (cumulative)
 
-- **Releases**: 1979 · **Merged PRs**: 7397 · **Open PRs**: 18 · **Closed issues**: 14010 · **Open issues**: 30 · **Commits**: 13045
+- **Releases**: 1998 · **Merged PRs**: 7403 · **Open PRs**: 19 · **Closed issues**: 14010 · **Open issues**: 30 · **Commits**: 13052
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 83 | 112 | 12 | 5 | 3 | 143 |
-| last60d | 2026-10-09 | 100 | 278 | 14 | 11 | 4 | 292 |
-| 90d | 2026-09-09 | 100 | 434 | 15 | 24 | 5 | 480 |
-| last180d | 2026-06-11 | 100 | 756 | 18 | 44 | 5 | 852 |
-| 360d | 2025-12-13 | 100 | 1237 | 18 | 84 | 6 | 1391 |
-| last720d | 2024-12-18 | 100 | 1912 | 18 | 259 | 8 | 1823 |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/appium). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.0.2` | ✅ latest |
+| 30d | 2026-11-09 | 100 | 116 | 13 | 5 | 3 | 154 |
+| last60d | 2026-10-10 | 100 | 264 | 15 | 11 | 4 | 303 |
+| 90d | 2026-09-10 | 100 | 432 | 16 | 24 | 5 | 491 |
+| last180d | 2026-06-12 | 100 | 758 | 19 | 44 | 5 | 863 |
+| 360d | 2025-12-14 | 100 | 1240 | 19 | 84 | 6 | 1402 |
+| last720d | 2024-12-19 | 100 | 1916 | 19 | 258 | 8 | 1827 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for appium lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:15:47Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:01:29Z._
