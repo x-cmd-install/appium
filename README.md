@@ -47,22 +47,30 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,322 · **Forks**: 6,305 · **Open issues**: 14,040 · **Contributors**: 380
+- **Stars**: 22,323 · **Forks**: 6,306 · **Open issues**: 14,040 · **Contributors**: 380
 
 ## Totals (cumulative)
 
-- **Releases**: 1998 · **Merged PRs**: 7415 · **Open PRs**: 19 · **Closed issues**: 14015 · **Open issues**: 25 · **Commits**: 13064
+- **Releases**: 1998 · **Merged PRs**: 7415 · **Open PRs**: 27 · **Closed issues**: 14015 · **Open issues**: 25 · **Commits**: 13064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 100 | 127 | 13 | 5 | 3 | 168 |
-| last60d | 2026-10-12 | 100 | 263 | 15 | 10 | 3 | 317 |
-| 90d | 2026-09-12 | 100 | 435 | 16 | 24 | 5 | 505 |
-| last180d | 2026-06-14 | 100 | 765 | 19 | 42 | 5 | 877 |
-| 360d | 2025-12-16 | 100 | 1246 | 19 | 83 | 6 | 1416 |
-| last720d | 2024-12-21 | 100 | 1925 | 19 | 256 | 8 | 1835 |
+| 30d | 2026-11-12 | 100 | 120 | 21 | 5 | 3 | 168 |
+| last60d | 2026-10-13 | 100 | 261 | 23 | 10 | 3 | 317 |
+| 90d | 2026-09-13 | 100 | 430 | 24 | 24 | 5 | 505 |
+| last180d | 2026-06-15 | 100 | 764 | 27 | 41 | 5 | 877 |
+| 360d | 2025-12-17 | 100 | 1243 | 27 | 83 | 6 | 1416 |
+| last720d | 2024-12-22 | 100 | 1925 | 27 | 256 | 8 | 1834 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/appium). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.1.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for appium lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:52:29Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:20:13Z._
