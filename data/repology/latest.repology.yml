@@ -2,8 +2,8 @@
   srcname: appium
   binname: appium
   visiblename: appium
-  version: 4.0.2
-  origversion: 4.0.2-1
+  version: 4.1.0
+  origversion: 4.1.0-1
   status: newest
   summary: Cross-platform automation framework for all kinds of apps
   maintainers:
@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: appium
   visiblename: appium
-  version: 4.0.2
+  version: 4.1.0
   origversion: null
   status: newest
   summary: Automation for Apps

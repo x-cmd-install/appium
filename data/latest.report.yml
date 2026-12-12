@@ -7,7 +7,7 @@ about:
   latestVersion: "@appium/types@3.1.0"
   latestRelease: "@appium/types@3.1.0"
   latestPrerelease: "@appium/images-plugin@6.0.0-beta.8"
-  collectedAt: 2026-12-11T16:51:30Z
+  collectedAt: 2026-12-12T15:19:34Z
 timeline:
   created: 2013-01-09
   lastCommit: 2026-12-11
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-09
   lastPrerelease: 2026-11-13
 popularity:
-  star: 22322
-  watcher: 838
-  fork: 6305
+  star: 22323
+  watcher: 837
+  fork: 6306
   release: 1998
   contributor: 380
-  pullRequest: 8327
+  pullRequest: 8335
   issue: 14040
 language:
   TypeScript: 3360416
@@ -32,63 +32,63 @@ language:
 totalBytes: 3457454
 recent:
   last30d:
-    since: 2026-11-11
+    since: 2026-11-12
     release: 100
-    mergedPR: 127
-    openPR: 13
+    mergedPR: 120
+    openPR: 21
     closedIssue: 5
     openIssue: 3
     commit: 168
   last60d:
-    since: 2026-10-12
+    since: 2026-10-13
     release: 100
-    mergedPR: 263
-    openPR: 15
+    mergedPR: 261
+    openPR: 23
     closedIssue: 10
     openIssue: 3
     commit: 317
   last90d:
-    since: 2026-09-12
+    since: 2026-09-13
     release: 100
-    mergedPR: 435
-    openPR: 16
+    mergedPR: 430
+    openPR: 24
     closedIssue: 24
     openIssue: 5
     commit: 505
   last180d:
-    since: 2026-06-14
+    since: 2026-06-15
     release: 100
-    mergedPR: 765
-    openPR: 19
-    closedIssue: 42
+    mergedPR: 764
+    openPR: 27
+    closedIssue: 41
     openIssue: 5
     commit: 877
   last360d:
-    since: 2025-12-16
+    since: 2025-12-17
     release: 100
-    mergedPR: 1246
-    openPR: 19
+    mergedPR: 1243
+    openPR: 27
     closedIssue: 83
     openIssue: 6
     commit: 1416
   last720d:
-    since: 2024-12-21
+    since: 2024-12-22
     release: 100
     mergedPR: 1925
-    openPR: 19
+    openPR: 27
     closedIssue: 256
     openIssue: 8
-    commit: 1835
+    commit: 1834
 total:
   release: 1998
   mergedPR: 7415
-  openPR: 19
+  openPR: 27
   closedIssue: 14015
   openIssue: 25
   commit: 13064
 ---
 path: /home/runner/.x-repo/github.com/appium/appium
-collectedAt: 2026-12-11T16:52:09Z
+collectedAt: 2026-12-12T15:20:07Z
 loc:
   TypeScript:
     code: 72186
