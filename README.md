@@ -43,34 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `@appium/types@3.1.0` (2026-12-09)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 22,344 · **Forks**: 6,310 · **Open issues**: 14,041 · **Contributors**: 382
+- **Stars**: 22,353 · **Forks**: 6,311 · **Open issues**: 14,041 · **Contributors**: 382
 
 ## Totals (cumulative)
 
-- **Releases**: 1998 · **Merged PRs**: 7449 · **Open PRs**: 19 · **Closed issues**: 14015 · **Open issues**: 26 · **Commits**: 13098
+- **Releases**: 1998 · **Merged PRs**: 7450 · **Open PRs**: 19 · **Closed issues**: 14015 · **Open issues**: 26 · **Commits**: 13099
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 52 | 131 | 11 | 4 | 4 | 148 |
-| last60d | 2026-10-18 | 100 | 267 | 15 | 8 | 4 | 299 |
-| 90d | 2026-09-18 | 100 | 456 | 16 | 22 | 6 | 520 |
-| last180d | 2026-06-20 | 100 | 781 | 19 | 41 | 6 | 880 |
-| 360d | 2025-12-22 | 100 | 1275 | 19 | 82 | 7 | 1447 |
-| last720d | 2024-12-27 | 100 | 1953 | 19 | 256 | 9 | 1865 |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/appium). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `4.1.0` | ✅ latest |
+| 30d | 2026-11-18 | 52 | 120 | 11 | 4 | 4 | 150 |
+| last60d | 2026-10-19 | 100 | 254 | 15 | 8 | 4 | 301 |
+| 90d | 2026-09-19 | 100 | 449 | 16 | 22 | 6 | 522 |
+| last180d | 2026-06-21 | 100 | 778 | 19 | 41 | 6 | 882 |
+| 360d | 2025-12-23 | 100 | 1273 | 19 | 82 | 7 | 1449 |
+| last720d | 2024-12-28 | 100 | 1950 | 19 | 256 | 9 | 1864 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for appium lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:07:03Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:12:40Z._
