@@ -14,11 +14,11 @@ x install appium
 
 ## Code insight
 
-Total: **104,768** lines of code across **741** files in the top 5 languages.
+Total: **104,877** lines of code across **741** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 79,227 | 11,926 | 9,588 | 588 |
+| TypeScript | 79,336 | 11,943 | 9,596 | 588 |
 | Json | 22,442 | 0 | 0 | 92 |
 | JavaScript | 1,972 | 609 | 319 | 34 |
 | Yaml | 559 | 3 | 7 | 10 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,380 · **Forks**: 6,315 · **Open issues**: 14,043 · **Contributors**: 384
+- **Stars**: 22,382 · **Forks**: 6,315 · **Open issues**: 14,045 · **Contributors**: 384
 
 ## Totals (cumulative)
 
-- **Releases**: 1998 · **Merged PRs**: 7484 · **Open PRs**: 21 · **Closed issues**: 14019 · **Open issues**: 24 · **Commits**: 13133
+- **Releases**: 1998 · **Merged PRs**: 7487 · **Open PRs**: 21 · **Closed issues**: 14020 · **Open issues**: 25 · **Commits**: 13136
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 37 | 132 | 13 | 3 | 3 | 157 |
-| last60d | 2026-10-25 | 100 | 242 | 16 | 10 | 3 | 288 |
-| 90d | 2026-09-25 | 100 | 465 | 18 | 25 | 5 | 531 |
-| last180d | 2026-06-27 | 100 | 789 | 21 | 43 | 5 | 896 |
-| 360d | 2025-12-29 | 100 | 1306 | 21 | 84 | 6 | 1487 |
-| last720d | 2025-01-03 | 100 | 1976 | 21 | 258 | 8 | 1884 |
+| 30d | 2026-11-25 | 37 | 134 | 13 | 4 | 4 | 160 |
+| last60d | 2026-10-26 | 100 | 234 | 16 | 11 | 4 | 291 |
+| 90d | 2026-09-26 | 100 | 461 | 18 | 26 | 6 | 534 |
+| last180d | 2026-06-28 | 100 | 790 | 21 | 44 | 6 | 899 |
+| 360d | 2025-12-30 | 100 | 1307 | 21 | 85 | 7 | 1490 |
+| last720d | 2025-01-04 | 100 | 1978 | 21 | 259 | 9 | 1885 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for appium lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:45:47Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:52:38Z._
