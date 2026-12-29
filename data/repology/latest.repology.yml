@@ -24,6 +24,18 @@
   origversion: null
   status: rolling
   summary: Automation for Apps
+- repo: vaur
+  srcname: appium
+  binname: appium
+  visiblename: appium
+  version: 4.1.0
+  origversion: 4.1.0-1
+  status: newest
+  summary: Cross-platform automation framework for all kinds of apps
+  maintainers:
+    - misaka13514@aur
+  licenses:
+    - Apache-2.0
 - repo: chocolatey
   binname: appium-desktop
   visiblename: Appium
