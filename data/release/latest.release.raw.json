@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/appium/appium/releases/475041001",
-  "assets_url": "https://api.github.com/repos/appium/appium/releases/475041001/assets",
-  "upload_url": "https://uploads.github.com/repos/appium/appium/releases/475041001/assets{?name,label}",
-  "html_url": "https://github.com/appium/appium/releases/tag/%40appium/base-driver%4011.0.3",
-  "id": 475041001,
+  "url": "https://api.github.com/repos/appium/appium/releases/502664091",
+  "assets_url": "https://api.github.com/repos/appium/appium/releases/502664091/assets",
+  "upload_url": "https://uploads.github.com/repos/appium/appium/releases/502664091/assets{?name,label}",
+  "html_url": "https://github.com/appium/appium/releases/tag/%40appium/universal-xml-plugin%405.0.1",
+  "id": 502664091,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAHLoSs4cUIzp",
-  "tag_name": "@appium/base-driver@11.0.3",
+  "node_id": "RE_kwDOAHLoSs4d9gub",
+  "tag_name": "@appium/universal-xml-plugin@5.0.1",
   "target_commitish": "master",
-  "name": "@appium/base-driver@11.0.3",
+  "name": "@appium/universal-xml-plugin@5.0.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-09T10:53:35Z",
-  "updated_at": "2026-12-09T10:53:41Z",
-  "published_at": "2026-12-09T10:53:41Z",
+  "created_at": "2026-12-29T16:17:16Z",
+  "updated_at": "2026-12-29T16:18:05Z",
+  "published_at": "2026-12-29T16:18:05Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/appium/appium/tarball/@appium/base-driver@11.0.3",
-  "zipball_url": "https://api.github.com/repos/appium/appium/zipball/@appium/base-driver@11.0.3",
-  "body": "## [11.0.3](https://github.com/appium/appium/compare/@appium/base-driver@11.0.2...@appium/base-driver@11.0.3) (2026-12-09)\n\n**Note:** Version bump only for package @appium/base-driver\n\n\n\n"
+  "tarball_url": "https://api.github.com/repos/appium/appium/tarball/@appium/universal-xml-plugin@5.0.1",
+  "zipball_url": "https://api.github.com/repos/appium/appium/zipball/@appium/universal-xml-plugin@5.0.1",
+  "body": "## [5.0.1](https://github.com/appium/appium/compare/@appium/universal-xml-plugin@5.0.0...@appium/universal-xml-plugin@5.0.1) (2026-12-29)\n\n### Bug Fixes\n\n* **universal-xml-plugin:** locate nodes by position when the source skips hidden siblings ([#23365](https://github.com/appium/appium/issues/23365)) ([d0d2f43](https://github.com/appium/appium/commit/d0d2f43371af6f6d404ed9cbd7c916867a7656b7))\n* **universal-xml-plugin:** skip non-element nodes in transformQuery ([#23391](https://github.com/appium/appium/issues/23391)) ([b423311](https://github.com/appium/appium/commit/b4233111071d255b5747e436ad3d854aa2e3ac35))\n"
 }
