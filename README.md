@@ -43,26 +43,34 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `@appium/universal-xml-plugin@5.0.1` (2026-12-29)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 22,401 · **Forks**: 6,325 · **Open issues**: 14,048 · **Contributors**: 391
+- **Stars**: 22,408 · **Forks**: 6,326 · **Open issues**: 14,048 · **Contributors**: 391
 
 ## Totals (cumulative)
 
-- **Releases**: 2022 · **Merged PRs**: 7555 · **Open PRs**: 24 · **Closed issues**: 14024 · **Open issues**: 24 · **Commits**: 13205
+- **Releases**: 2022 · **Merged PRs**: 7559 · **Open PRs**: 24 · **Closed issues**: 14024 · **Open issues**: 24 · **Commits**: 13209
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 43 | 167 | 18 | 5 | 6 | 201 |
-| last60d | 2026-11-02 | 100 | 284 | 21 | 12 | 6 | 346 |
-| 90d | 2026-10-03 | 100 | 494 | 22 | 26 | 7 | 552 |
-| last180d | 2026-07-05 | 100 | 831 | 23 | 44 | 8 | 949 |
-| 360d | 2026-01-06 | 100 | 1371 | 24 | 86 | 9 | 1559 |
-| last720d | 2025-01-11 | 100 | 2033 | 24 | 251 | 11 | 1941 |
+| 30d | 2026-12-03 | 43 | 170 | 18 | 5 | 6 | 206 |
+| last60d | 2026-11-03 | 100 | 284 | 21 | 12 | 6 | 351 |
+| 90d | 2026-10-04 | 100 | 473 | 22 | 23 | 7 | 557 |
+| last180d | 2026-07-06 | 100 | 833 | 23 | 44 | 8 | 954 |
+| 360d | 2026-01-07 | 100 | 1374 | 24 | 85 | 9 | 1564 |
+| last720d | 2025-01-12 | 100 | 2037 | 24 | 251 | 11 | 1941 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/appium). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for appium lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:05:50Z._
