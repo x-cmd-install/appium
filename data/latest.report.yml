@@ -2,25 +2,25 @@ about:
   description: "Cross-platform automation framework for all kinds of apps, built on top of the W3C WebDriver protocol"
   license: Apache-2.0
   homepage: http://appium.io/
-  head: df7deac
+  head: 5d1759f
   archived: false
   latestVersion: "@appium/universal-xml-plugin@5.0.1"
   latestRelease: "@appium/universal-xml-plugin@5.0.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:39:50Z
+  collectedAt: 2027-01-02T07:05:18Z
 timeline:
   created: 2013-01-09
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-29
   lastRelease: 2026-12-29
   lastPrerelease: 
 popularity:
-  star: 22401
+  star: 22408
   watcher: 836
-  fork: 6325
+  fork: 6326
   release: 2022
   contributor: 391
-  pullRequest: 8482
+  pullRequest: 8486
   issue: 14048
 language:
   TypeScript: 3861437
@@ -32,63 +32,63 @@ language:
 totalBytes: 4002683
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 43
-    mergedPR: 167
+    mergedPR: 170
     openPR: 18
     closedIssue: 5
     openIssue: 6
-    commit: 201
+    commit: 206
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 100
     mergedPR: 284
     openPR: 21
     closedIssue: 12
     openIssue: 6
-    commit: 346
+    commit: 351
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 100
-    mergedPR: 494
+    mergedPR: 473
     openPR: 22
-    closedIssue: 26
+    closedIssue: 23
     openIssue: 7
-    commit: 552
+    commit: 557
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 100
-    mergedPR: 831
+    mergedPR: 833
     openPR: 23
     closedIssue: 44
     openIssue: 8
-    commit: 949
+    commit: 954
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1371
+    mergedPR: 1374
     openPR: 24
-    closedIssue: 86
+    closedIssue: 85
     openIssue: 9
-    commit: 1559
+    commit: 1564
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 2033
+    mergedPR: 2037
     openPR: 24
     closedIssue: 251
     openIssue: 11
     commit: 1941
 total:
   release: 2022
-  mergedPR: 7555
+  mergedPR: 7559
   openPR: 24
   closedIssue: 14024
   openIssue: 24
-  commit: 13205
+  commit: 13209
 ---
 path: /home/runner/.x-repo/github.com/appium/appium
-collectedAt: 2027-01-01T07:40:19Z
+collectedAt: 2027-01-02T07:05:45Z
 loc:
   TypeScript:
     code: 82223
@@ -137,8 +137,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 34013
-    blanks: 20413
+    comments: 34037
+    blanks: 20421
     files: 299
   Text:
     code: 0
@@ -147,8 +147,8 @@ loc:
     files: 7
 total:
   code: 105730
-  comments: 47181
-  blanks: 30838
+  comments: 47205
+  blanks: 30846
   files: 1063
 ---
 date: "2026-12-28"
